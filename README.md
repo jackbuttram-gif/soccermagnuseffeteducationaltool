@@ -1,0 +1,2 @@
+# soccermagnuseffeteducationaltool
+magnus effect sim
